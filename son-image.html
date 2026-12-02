@@ -13,21 +13,36 @@
   <p><a href="index.html">&larr; Retour à l'accueil</a></p>
 
   <h1>Son et composition à l'image</h1>
-  <p>Courte phrase pour présenter cette catégorie (musique et sound design sur vidéo, outils utilisés...).</p>
 
   <!-- ===== PROJET 1 =====
-       Pour ajouter un projet, copie-colle tout le bloc <section> ... </section> -->
+       Pour ajouter un projet, copie-colle tout le bloc <section> ... </section>
+       L'iframe affiche le lecteur YouTube dans la page.
+       src = https://www.youtube.com/embed/ + l'identifiant de la vidéo (la fin du lien youtu.be/...)
+       Le style rend la vidéo adaptée à l'écran (téléphone compris), en format 16:9 -->
   <section>
-    <h2>Titre du projet 1</h2>
-    <p>Description en une ou deux lignes : type de projet, ton rôle, outils (Pro Tools...).</p>
-    <p><a href="https://example.com" target="_blank" rel="noopener">Voir la vidéo</a></p>
+    <h2>Titre de la vidéo 1</h2>
+    <p>Description à compléter.</p>
+    <iframe
+      src="https://www.youtube.com/embed/Uiing1dOSz0"
+      title="Titre de la vidéo 1"
+      style="width: 100%; max-width: 560px; aspect-ratio: 16 / 9; border: 0;"
+      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen></iframe>
+    <!-- Lien de secours si le lecteur ne s'affiche pas -->
+    <p><a href="https://youtu.be/Uiing1dOSz0" target="_blank" rel="noopener">Voir sur YouTube</a></p>
   </section>
 
   <!-- ===== PROJET 2 ===== -->
   <section>
-    <h2>Titre du projet 2</h2>
-    <p>Description en une ou deux lignes.</p>
-    <p><a href="https://example.com" target="_blank" rel="noopener">Voir la vidéo</a></p>
+    <h2>Titre de la vidéo 2</h2>
+    <p>Description à compléter.</p>
+    <iframe
+      src="https://www.youtube.com/embed/koMErn678b8"
+      title="Titre de la vidéo 2"
+      style="width: 100%; max-width: 560px; aspect-ratio: 16 / 9; border: 0;"
+      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen></iframe>
+    <p><a href="https://youtu.be/koMErn678b8" target="_blank" rel="noopener">Voir sur YouTube</a></p>
   </section>
 
 </body>
