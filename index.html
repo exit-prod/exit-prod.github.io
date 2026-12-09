@@ -13,13 +13,18 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<!-- La classe "accueil" permet à style.css de mettre en forme cette page autrement que les autres -->
+<body class="accueil">
 
   <!-- ===== EN-TÊTE : titre principal et présentation ===== -->
   <header>
-    <!-- La classe "nom" empêche le nom d'être coupé en deux en fin de ligne (voir style.css) -->
-    <h1>Portfolio sonore de <span class="nom">Noam Hache-Rennes</span></h1>
-    <p>Compositeur / étudiant en techniques du son (alias Exit).</p>
+    <!-- Chaque morceau du titre a sa classe, pour pouvoir jouer sur la taille dans style.css -->
+    <h1>
+      <span class="surtitre">Portfolio sonore de</span>
+      <span class="prenom">Noam</span>
+      <span class="nom">Hache-Rennes</span>
+    </h1>
+    <p class="role">Compositeur / étudiant en techniques du son (alias Exit).</p>
     <p>Étudiant en école de son (deuxième année d'ISTS à l'ESRA Paris), à la recherche d'un stage pour juin et/ou juillet 2027.</p>
   </header>
 
@@ -27,7 +32,8 @@
   <main>
     <h2>Catégories</h2>
     <ul>
-      <!-- href = le nom du fichier vers lequel le lien mène -->
+      <!-- href = le nom du fichier vers lequel le lien mène.
+           Les numéros 01, 02, 03 sont ajoutés automatiquement par style.css -->
       <li><a href="production-musicale.html">Production musicale</a></li>
       <li><a href="son-image.html">Son et composition à l'image</a></li>
       <li><a href="production-sonore.html">Production sonore</a></li>
